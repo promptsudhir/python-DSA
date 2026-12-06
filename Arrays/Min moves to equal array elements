@@ -1,5 +1,5 @@
-class Solution:
-    def minMoves(self, nums: List[int]) -> int:
+
+def minMoves( nums) -> int:
         largest = max(nums)
         moves = 0
         for num in nums:
