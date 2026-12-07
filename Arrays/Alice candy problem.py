@@ -2,7 +2,7 @@
 
 candyType = [1,1,2,2,3,3]
 
-# different number means differnet candy
+# different number means differnet type of candy
 
 def solution(candyType):
     canEat = len(candyType)//2 # since she can only eat half of all the candies

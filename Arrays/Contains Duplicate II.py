@@ -1,6 +1,6 @@
 # Given an integer array nums and an integer k, return true if there are two distinct indices i and j in the array such that nums[i] == nums[j] and abs(i - j) <= k.
 
-nums = [1,2,3,1]
+nums = [1,2,1,3]
 k = 3
 
 def solution(nums, k):
