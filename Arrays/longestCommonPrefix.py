@@ -10,14 +10,13 @@ def solution(strs):
     for word in strs[1:]: # start comparison from the second string
         while not word.startswith(prefix): 
             prefix = prefix[:-1]
-# while our word(other strings from str) dont start with the prefix, we decrease it by one(remove one aplhabet) from the back until our string starts with the prefix(the reduced one )
+
+    # while our word(other strings from str) dont start with the prefix, we decrease it by one(remove one aplhabet) from the back until our string starts with the prefix(the reduced one )
 
             if prefix == "":
                 return ""
-            # if the prefix gets reduced to nothing, we return an empty string
+            # if the prefix gets reduced to nothing, we return an empty string, meaning that theres no common prefix 
 
-    return prefix            
-
-
-
+    return prefix  
+        
 print(solution(strs))
