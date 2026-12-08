@@ -1,7 +1,5 @@
 # Python DSA
 
-My Data Structures and Algorithms learning journey using Python.
-
 ## Topics
 
 | Topic | Problems Solved |
