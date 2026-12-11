@@ -2,7 +2,7 @@ nums = [3,0,1]
 
 # here we have to return the number which is not present in the array, but is present in the range of the arrray
 
-# as here we can see that the range of our nums array is 0 to 3 => 0,1,2,3,4
+# as here we can see that the range of our nums array is 0 to 3 => 0,1,2,3
 # but 2 is not in nums
 
 
