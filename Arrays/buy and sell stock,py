@@ -1,16 +1,21 @@
-class Solution:
-    def maxProfit(self, prices: list[int]) -> int:
-        left = 0
-        right = 1
-        profit = 0
+prices = [2,3,5,7,4]
 
-        while right < len(prices):
-            if prices[left] < prices[right]:
-                current_profit = prices[right] - prices[left]
-                profit = max(current_profit , profit)
+def solution(prices) -> int:
+        left = 0 # buying price 
+        right = 1 # selling profit 
+        profit = 0 # to store profit value everytime we get a pair of new buying n selling price 
+
+        while right < len(prices): # so we dont exceed the given the index 
+
+            if prices[left] < prices[right]: # because we want the buying price to be smaller than the selling price, and if its not, we will current selling price our new buying price 
+                current_profit = prices[right] - prices[left] # everytime we encounter a buy n sell price we store them as current profit 
+
+                profit = max(current_profit , profit) # we compare the profits everytime we encounter a pair and store it as our profit 
             else:
                 left = right
-            right +=1
+            right +=1 # we move the right pointer by 1 
+
+            
         return profit             
                 
-        
+print(solution(prices))     # output = 5, that means we bought the stock at buiyng price of 2 and sold at a price of 7, profit = 7 - 5 => 2  

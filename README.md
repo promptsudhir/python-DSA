@@ -4,8 +4,8 @@
 
 | Topic | Problems Solved |
 |---|---:|
-| Arrays | 13 |
-| Strings | 0 |
+| Arrays | 15 |
+| Strings | 1 |
 | Hashing | 0 |
 | Two Pointers | 0 |
 
